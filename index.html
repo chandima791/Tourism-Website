@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tourism with Chandima | Curated Private Tours in Sri Lanka</title>
+  <meta name="description" content="Explore authentic Sri Lanka with Chandima — licensed private chauffeur-guide offering bespoke cultural, highland tea country, wildlife safari, and coastal journeys." />
+
+  <!-- Google Fonts: Cormorant Garamond (Display) + Plus Jakarta Sans (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Browser CDN (Zero Node.js) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ceylon: {
+              emerald: '#0b2b26',
+              pine: '#14453d',
+              gold: '#d4a359',
+              amber: '#e5b869',
+              linen: '#faf7f2',
+              sand: '#f2ece1',
+              terracotta: '#b85042',
+            }
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-[#faf7f2] text-[#16221f] antialiased selection:bg-[#d4a359]/30 selection:text-[#0b2b26]">
+
+  <!-- =====================================================================
+       FIXED GLASS NAVIGATION BAR
+  ===================================================================== -->
+  <header id="site-header" class="nav-glass fixed top-0 inset-x-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <span class="w-10 h-10 rounded-full bg-[#d4a359]/20 border border-[#d4a359]/60 flex items-center justify-center text-[#e5b869] group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.5 9.5l-5 2-2 5 5-2 2-5z" />
+            </svg>
+          </span>
+          <div>
+            <span class="font-display text-xl sm:text-2xl font-bold tracking-wide text-white block leading-none">
+              Tourism with <span class="text-[#e5b869]">Chandima</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-white/70 font-medium block mt-1">
+              Sri Lanka Private Expeditions
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/90">
+          <a href="#destinations" class="hover:text-[#e5b869] transition-colors">Destinations</a>
+          <a href="#packages" class="hover:text-[#e5b869] transition-colors">Tour Packages</a>
+          <a href="#about" class="hover:text-[#e5b869] transition-colors">Meet Chandima</a>
+          <a href="#gallery" class="hover:text-[#e5b869] transition-colors">Gallery</a>
+          <a href="#reviews" class="hover:text-[#e5b869] transition-colors">Reviews</a>
+        </nav>
+
+        <!-- Actions: Currency Switcher + Plan Trip CTA -->
+        <div class="hidden md:flex items-center gap-3">
+          <div class="inline-flex items-center rounded-full bg-white/10 p-1 border border-white/15" role="group" aria-label="Currency toggle">
+            <button type="button" class="currency-btn active text-xs px-2.5 py-1 rounded-full transition-colors text-white" data-currency="USD">USD</button>
+            <button type="button" class="currency-btn text-xs px-2.5 py-1 rounded-full transition-colors text-white" data-currency="LKR">LKR</button>
+          </div>
+          <a href="#book" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] font-bold text-sm shadow-lg shadow-black/20 transition-all hover:-translate-y-0.5">
+            <span>Plan My Trip</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors" aria-label="Toggle Menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#0b2b26]/98 border-t border-white/10 px-6 py-5 space-y-4">
+      <div class="flex flex-col space-y-3 text-white/90 text-sm font-medium">
+        <a href="#destinations" class="mobile-nav-link py-1.5 hover:text-[#e5b869]">Destinations</a>
+        <a href="#packages" class="mobile-nav-link py-1.5 hover:text-[#e5b869]">Tour Packages</a>
+        <a href="#about" class="mobile-nav-link py-1.5 hover:text-[#e5b869]">Meet Chandima</a>
+        <a href="#gallery" class="mobile-nav-link py-1.5 hover:text-[#e5b869]">Gallery</a>
+        <a href="#reviews" class="mobile-nav-link py-1.5 hover:text-[#e5b869]">Reviews</a>
+      </div>
+      <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+        <div class="inline-flex items-center rounded-full bg-white/10 p-1 border border-white/15">
+          <button type="button" class="currency-btn active text-xs px-3 py-1 rounded-full text-white" data-currency="USD">USD $</button>
+          <button type="button" class="currency-btn text-xs px-3 py-1 rounded-full text-white" data-currency="LKR">LKR Rs</button>
+        </div>
+        <a href="#book" class="mobile-nav-link px-5 py-2.5 rounded-full bg-[#d4a359] text-[#0b2b26] font-bold text-sm">
+          Plan My Trip
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       FULL-BLEED EDITORIAL HERO SECTION
+  ===================================================================== -->
+  <section id="hero" class="relative min-h-[96vh] flex items-end pb-12 pt-32 overflow-hidden bg-[#0b2b26]">
+    <!-- Background Image with Ken Burns Motion -->
+    <div class="absolute inset-0">
+      <img
+        src="assets/images/hero-sigiriya.jpg"
+        alt="Golden sunrise over Sigiriya Lion Rock Fortress surrounded by misty jungle in Sri Lanka"
+        class="w-full h-full object-cover object-center hero-ken-burns opacity-90"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26] via-[#0b2b26]/55 to-[#0b2b26]/40"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#0b2b26]/85 via-[#0b2b26]/35 to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#d4a359]/40 text-[#e5b869] text-xs font-semibold uppercase tracking-[0.18em] mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#e5b869] animate-pulse"></span>
+          SLTDA Licensed Private Chauffeur-Guide · Sri Lanka
+        </div>
+
+        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.03] tracking-tight">
+          Discover Sri Lanka, <br />
+          <span class="italic font-medium text-[#e5b869]">Beyond the Guidebook.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-stone-200/95 max-w-2xl leading-relaxed">
+          From misty tea trails in Ella and sunrise climbs up Sigiriya to wild leopard safaris and golden southern shores — explore the Pearl of the Indian Ocean at your own pace with <strong class="text-white font-semibold">Chandima</strong>.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#packages" class="px-7 py-3.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] font-bold text-sm sm:text-base shadow-xl shadow-black/25 transition-all hover:-translate-y-0.5">
+            Explore Curated Tours
+          </a>
+          <a href="#about" class="px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white font-semibold text-sm sm:text-base transition-all">
+            Meet Your Guide
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Quick Tour Finder Bar -->
+      <form id="hero-search-form" class="mt-12 bg-white/95 backdrop-blur-xl rounded-2xl sm:rounded-3xl p-4 sm:p-5 shadow-2xl shadow-black/30 border border-white/50 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+        <div>
+          <label for="hero-interest" class="block text-[11px] font-bold uppercase tracking-wider text-[#52615d] mb-1.5">Experience Focus</label>
+          <select id="hero-interest" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-3.5 py-2.5 text-sm font-semibold text-[#0b2b26] focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+            <option value="all">All Sri Lanka Experiences</option>
+            <option value="cultural">Ancient Culture &amp; Temples</option>
+            <option value="highlands">Tea Hills &amp; Scenic Train</option>
+            <option value="wildlife">National Park Safaris</option>
+            <option value="coast">Beaches &amp; Galle Fort</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="hero-duration" class="block text-[11px] font-bold uppercase tracking-wider text-[#52615d] mb-1.5">Trip Length</label>
+          <select id="hero-duration" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-3.5 py-2.5 text-sm font-semibold text-[#0b2b26] focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+            <option value="all">Any Duration</option>
+            <option value="short">Short Escape (4–5 Days)</option>
+            <option value="medium">Classic Week (7–9 Days)</option>
+            <option value="long">Grand Loop (12–14 Days)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="hero-guests" class="block text-[11px] font-bold uppercase tracking-wider text-[#52615d] mb-1.5">Travelers</label>
+          <select id="hero-guests" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-3.5 py-2.5 text-sm font-semibold text-[#0b2b26] focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+            <option value="1">1 Solo Traveler</option>
+            <option value="2" selected>2 Travelers (Couple)</option>
+            <option value="4">4 Travelers (Small Group)</option>
+            <option value="6">6+ Family / Friends</option>
+          </select>
+        </div>
+
+        <button type="submit" class="w-full py-3 px-5 rounded-xl bg-[#0b2b26] hover:bg-[#14453d] text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors shadow-lg">
+          <span>Find Matching Tour</span>
+          <svg class="w-4 h-4 text-[#e5b869]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+          </svg>
+        </button>
+      </form>
+
+      <!-- Trust Bar -->
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 pt-6 border-t border-white/15 text-white">
+        <div>
+          <p class="font-display text-2xl sm:text-3xl font-bold text-[#e5b869]">12+ Years</p>
+          <p class="text-xs text-stone-300 mt-0.5">Local Chauffeur-Guiding</p>
+        </div>
+        <div>
+          <p class="font-display text-2xl sm:text-3xl font-bold text-[#e5b869]">450+</p>
+          <p class="text-xs text-stone-300 mt-0.5">Private Tours Completed</p>
+        </div>
+        <div>
+          <p class="font-display text-2xl sm:text-3xl font-bold text-[#e5b869]">4.98 / 5</p>
+          <p class="text-xs text-stone-300 mt-0.5">Guest Satisfaction Score</p>
+        </div>
+        <div>
+          <p class="font-display text-2xl sm:text-3xl font-bold text-[#e5b869]">100%</p>
+          <p class="text-xs text-stone-300 mt-0.5">Custom Flexible Itineraries</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SIGNATURE DESTINATIONS (FILTERABLE BENTO GRID)
+  ===================================================================== -->
+  <section id="destinations" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#b85042]">Iconic Regions</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-[#0b2b26] mt-2">
+          Handpicked Sri Lankan <span class="italic font-medium">Wonders</span>
+        </h2>
+        <p class="text-stone-600 mt-3 max-w-xl text-sm sm:text-base">
+          Filter by landscape to explore ancient royal citadels, emerald misty railroads, untamed national parks, and palm-lined bays.
+        </p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="filter-btn dest-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-[#0b2b26] transition-all" data-filter="all">All Places</button>
+        <button type="button" class="filter-btn dest-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-[#0b2b26] transition-all" data-filter="cultural">Cultural Triangle</button>
+        <button type="button" class="filter-btn dest-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-[#0b2b26] transition-all" data-filter="highlands">Hill Country</button>
+        <button type="button" class="filter-btn dest-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-[#0b2b26] transition-all" data-filter="wildlife">Wildlife</button>
+        <button type="button" class="filter-btn dest-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-[#0b2b26] transition-all" data-filter="coast">Southern Coast</button>
+      </div>
+    </div>
+
+    <!-- Bento Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card 1: Sigiriya (Featured Span 2 on LG) -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow lg:col-span-2 h-[360px] sm:h-[420px] reveal" data-category="cultural">
+        <img src="assets/images/hero-sigiriya.jpg" alt="Sigiriya Lion Rock Fortress at sunrise" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26]/90 via-[#0b2b26]/25 to-transparent"></div>
+        <div class="absolute top-5 left-5 flex items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-white/90 text-[#0b2b26] text-xs font-bold">UNESCO Heritage</span>
+          <span class="px-3 py-1 rounded-full bg-[#0b2b26]/80 text-[#e5b869] text-xs font-semibold backdrop-blur-sm">Best: Jan – Sep</span>
+        </div>
+        <div class="absolute bottom-6 left-6 right-6 text-white">
+          <p class="text-xs uppercase tracking-widest text-[#e5b869] font-semibold">Cultural Triangle · Matale</p>
+          <h3 class="font-display text-3xl sm:text-4xl font-bold mt-1">Sigiriya Lion Rock Fortress</h3>
+          <p class="text-sm text-stone-200 mt-2 max-w-xl">Climb King Kashyapa’s 5th-century sky citadel at first light, passing mirror walls, frescoes, and misty water gardens.</p>
+        </div>
+      </article>
+
+      <!-- Card 2: Ella Nine Arch Bridge -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow h-[360px] sm:h-[420px] reveal reveal-delay-1" data-category="highlands">
+        <img src="assets/images/ella-train.jpg" alt="Scenic blue train crossing Nine Arch Bridge in Ella Sri Lanka" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26]/90 via-[#0b2b26]/20 to-transparent"></div>
+        <div class="absolute top-5 left-5">
+          <span class="px-3 py-1 rounded-full bg-white/90 text-[#0b2b26] text-xs font-bold">Hill Country</span>
+        </div>
+        <div class="absolute bottom-6 left-6 right-6 text-white">
+          <p class="text-xs uppercase tracking-widest text-[#e5b869] font-semibold">1,041m Elevation · Badulla</p>
+          <h3 class="font-display text-3xl font-bold mt-1">Ella &amp; Nine Arch Bridge</h3>
+          <p class="text-sm text-stone-200 mt-2">Ride the legendary blue mountain train past emerald tea slopes and misty waterfalls.</p>
+        </div>
+      </article>
+
+      <!-- Card 3: Yala Wildlife -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow h-[360px] reveal" data-category="wildlife">
+        <img src="assets/images/yala-wildlife.jpg" alt="Wild elephants in Yala National Park lagoon at dawn" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26]/90 via-[#0b2b26]/20 to-transparent"></div>
+        <div class="absolute top-5 left-5">
+          <span class="px-3 py-1 rounded-full bg-white/90 text-[#0b2b26] text-xs font-bold">4x4 Jeep Safari</span>
+        </div>
+        <div class="absolute bottom-6 left-6 right-6 text-white">
+          <p class="text-xs uppercase tracking-widest text-[#e5b869] font-semibold">Southeast Wilderness</p>
+          <h3 class="font-display text-3xl font-bold mt-1">Yala National Park</h3>
+          <p class="text-sm text-stone-200 mt-2">Spot wild Sri Lankan leopards, elephant herds, and vibrant birdlife across coastal lagoons.</p>
+        </div>
+      </article>
+
+      <!-- Card 4: Kandy Sacred Heritage -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow h-[360px] reveal reveal-delay-1" data-category="cultural">
+        <img src="assets/images/kandy-culture.jpg" alt="Temple of the Sacred Tooth Relic and Kandy Lake at twilight" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26]/90 via-[#0b2b26]/20 to-transparent"></div>
+        <div class="absolute top-5 left-5">
+          <span class="px-3 py-1 rounded-full bg-white/90 text-[#0b2b26] text-xs font-bold">Royal Capital</span>
+        </div>
+        <div class="absolute bottom-6 left-6 right-6 text-white">
+          <p class="text-xs uppercase tracking-widest text-[#e5b869] font-semibold">Central Highlands</p>
+          <h3 class="font-display text-3xl font-bold mt-1">Sacred Kandy</h3>
+          <p class="text-sm text-stone-200 mt-2">Witness evening oil-lamp ceremonies at Sri Dalada Maligawa and tranquil reflections on Kandy Lake.</p>
+        </div>
+      </article>
+
+      <!-- Card 5: Mirissa Coast -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow h-[360px] reveal reveal-delay-2" data-category="coast">
+        <img src="assets/images/mirissa-beach.jpg" alt="Mirissa Coconut Tree Hill and turquoise beach in Sri Lanka" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26]/90 via-[#0b2b26]/20 to-transparent"></div>
+        <div class="absolute top-5 left-5">
+          <span class="px-3 py-1 rounded-full bg-white/90 text-[#0b2b26] text-xs font-bold">Whales &amp; Palms</span>
+        </div>
+        <div class="absolute bottom-6 left-6 right-6 text-white">
+          <p class="text-xs uppercase tracking-widest text-[#e5b869] font-semibold">Southern Coast · Matara</p>
+          <h3 class="font-display text-3xl font-bold mt-1">Mirissa Tropical Bay</h3>
+          <p class="text-sm text-stone-200 mt-2">Golden coves, blue whale watching mornings, and warm Indian Ocean sunsets under tall palms.</p>
+        </div>
+      </article>
+
+      <!-- Card 6: Galle Dutch Fort (Full-width feature card on Coast filter) -->
+      <article class="destination-card group relative rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-shadow lg:col-span-3 h-[340px] reveal" data-category="coast">
+        <img src="assets/images/galle-coast.jpg" alt="Galle Fort lighthouse and ocean ramparts at sunset" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0b2b26]/90 via-[#0b2b26]/45 to-transparent"></div>
+        <div class="absolute inset-y-0 left-0 flex flex-col justify-center p-8 sm:p-12 max-w-2xl text-white">
+          <span class="inline-block w-fit px-3.5 py-1 rounded-full bg-[#d4a359] text-[#0b2b26] text-xs font-bold uppercase tracking-wider mb-3">
+            UNESCO Living Fort
+          </span>
+          <h3 class="font-display text-3xl sm:text-4xl font-bold">Galle Dutch Fort &amp; Lighthouse</h3>
+          <p class="text-sm sm:text-base text-stone-200 mt-3 leading-relaxed">
+            Stroll 17th-century coral-stone ramparts with Chandima, discover artisan spice boutiques, and watch the sun dip into the Indian Ocean.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CURATED TOUR PACKAGES (WITH INTERACTIVE ITINERARY MODAL)
+  ===================================================================== -->
+  <section id="packages" class="py-20 sm:py-24 bg-[#f2ece1] ceylon-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#b85042]">Tailor-Made Journeys</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-bold text-[#0b2b26] mt-2">
+            Signature Private <span class="italic font-medium">Tour Packages</span>
+          </h2>
+          <p class="text-stone-600 mt-3 max-w-2xl text-sm sm:text-base">
+            Every itinerary below is 100% private for your group — no crowded tour buses. Click any journey to inspect the day-by-day route or customize it.
+          </p>
+        </div>
+        <button id="reset-package-filter" type="button" class="self-start sm:self-auto text-xs font-bold uppercase tracking-wider text-[#0b2b26] underline underline-offset-4 hover:text-[#b85042] transition-colors">
+          Show All Packages
+        </button>
+      </div>
+
+      <!-- Packages Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Package 1 -->
+        <article class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-stone-200/70 flex flex-col transition-all duration-300 reveal" data-themes="cultural,highlands" data-duration-group="medium">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/ella-train.jpg" alt="Cultural Heritage and Misty Highlands Tour" class="w-full h-full object-cover" />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-[#0b2b26] text-[#e5b869] text-xs font-bold">7 Days / 6 Nights</span>
+              <span class="px-3.5 py-1 rounded-full bg-white/95 text-[#0b2b26] text-xs font-bold">Best Seller</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#b85042]">Negombo · Sigiriya · Kandy · Nuwara Eliya · Ella</p>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0b2b26] mt-1.5">Cultural Heritage &amp; Misty Highlands</h3>
+              <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                Ancient royal rock fortresses, sacred temple rituals, Ceylon tea estates, and the world-famous scenic blue train ride through misty Ella peaks.
+              </p>
+              <ul class="mt-5 grid grid-cols-2 gap-2 text-xs text-stone-700 font-medium">
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Private A/C Vehicle</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Reserved Train Seats</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Boutique Hotels</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Village Clay-Pot Lunch</li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-stone-100 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-stone-500 block">From (Per Person)</span>
+                <span class="text-2xl font-extrabold text-[#0b2b26]" data-price-usd="890">$890</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <button type="button" data-open-package="cultural-highlands" class="px-4 py-2.5 rounded-full border border-[#0b2b26] text-[#0b2b26] hover:bg-[#0b2b26] hover:text-white text-xs sm:text-sm font-bold transition-colors">
+                  View Itinerary
+                </button>
+                <button type="button" data-select-package="cultural-highlands" class="px-5 py-2.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] text-xs sm:text-sm font-bold transition-colors">
+                  Book Tour
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 2 -->
+        <article class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-stone-200/70 flex flex-col transition-all duration-300 reveal reveal-delay-1" data-themes="wildlife,coast,highlands" data-duration-group="medium">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/yala-wildlife.jpg" alt="Wild Ceylon and Southern Shores Tour" class="w-full h-full object-cover" />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-[#0b2b26] text-[#e5b869] text-xs font-bold">9 Days / 8 Nights</span>
+              <span class="px-3.5 py-1 rounded-full bg-white/95 text-[#0b2b26] text-xs font-bold">Wildlife + Coast</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#b85042]">Kandy · Ella · Yala Safari · Mirissa · Galle Fort</p>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0b2b26] mt-1.5">Wild Ceylon &amp; Southern Shores</h3>
+              <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                Highland mountain walks meet dawn 4x4 leopard safaris in Yala, blue whale cruises in Mirissa, and golden sunsets inside Galle Fort.
+              </p>
+              <ul class="mt-5 grid grid-cols-2 gap-2 text-xs text-stone-700 font-medium">
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Private 4x4 Safari Jeep</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Oceanfront Stays</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Galle Heritage Walk</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Airport VIP Pickup</li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-stone-100 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-stone-500 block">From (Per Person)</span>
+                <span class="text-2xl font-extrabold text-[#0b2b26]" data-price-usd="1180">$1,180</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <button type="button" data-open-package="wild-ceylon-south" class="px-4 py-2.5 rounded-full border border-[#0b2b26] text-[#0b2b26] hover:bg-[#0b2b26] hover:text-white text-xs sm:text-sm font-bold transition-colors">
+                  View Itinerary
+                </button>
+                <button type="button" data-select-package="wild-ceylon-south" class="px-5 py-2.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] text-xs sm:text-sm font-bold transition-colors">
+                  Book Tour
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-stone-200/70 flex flex-col transition-all duration-300 reveal" data-themes="cultural,highlands,wildlife,coast" data-duration-group="long">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/hero-sigiriya.jpg" alt="The Grand Sri Lanka Odyssey 14 Day Tour" class="w-full h-full object-cover" />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-[#0b2b26] text-[#e5b869] text-xs font-bold">14 Days / 13 Nights</span>
+              <span class="px-3.5 py-1 rounded-full bg-white/95 text-[#0b2b26] text-xs font-bold">Complete Island</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#b85042]">Anuradhapura · Sigiriya · Kandy · Ella · Yala · Galle</p>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0b2b26] mt-1.5">The Grand Sri Lanka Odyssey</h3>
+              <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                Our flagship all-island expedition blending sacred ancient cities, wildlife elephant gatherings, tea planter bungalows, and tropical coastal relaxation.
+              </p>
+              <ul class="mt-5 grid grid-cols-2 gap-2 text-xs text-stone-700 font-medium">
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> 2 National Park Safaris</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Tea Bungalow Stay</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Executive Van / SUV</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> 24/7 Local Concierge</li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-stone-100 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-stone-500 block">From (Per Person)</span>
+                <span class="text-2xl font-extrabold text-[#0b2b26]" data-price-usd="1790">$1,790</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <button type="button" data-open-package="grand-odyssey" class="px-4 py-2.5 rounded-full border border-[#0b2b26] text-[#0b2b26] hover:bg-[#0b2b26] hover:text-white text-xs sm:text-sm font-bold transition-colors">
+                  View Itinerary
+                </button>
+                <button type="button" data-select-package="grand-odyssey" class="px-5 py-2.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] text-xs sm:text-sm font-bold transition-colors">
+                  Book Tour
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 4 -->
+        <article class="package-card bg-white rounded-3xl overflow-hidden shadow-lg border border-stone-200/70 flex flex-col transition-all duration-300 reveal reveal-delay-1" data-themes="highlands,coast,wildlife" data-duration-group="short">
+          <div class="relative h-64 overflow-hidden">
+            <img src="assets/images/galle-coast.jpg" alt="Tea Highlands and Coastal Escape" class="w-full h-full object-cover" />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-[#0b2b26] text-[#e5b869] text-xs font-bold">4 Days / 3 Nights</span>
+              <span class="px-3.5 py-1 rounded-full bg-white/95 text-[#0b2b26] text-xs font-bold">Short Break</span>
+            </div>
+          </div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#b85042]">Colombo · Ella · Udawalawe · Galle Fort</p>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0b2b26] mt-1.5">Tea Highlands &amp; Coastal Escape</h3>
+              <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                Designed for stopovers and long weekends — soak in Ella’s mountain vistas, see wild elephants in Udawalawe, and dine inside Galle Fort.
+              </p>
+              <ul class="mt-5 grid grid-cols-2 gap-2 text-xs text-stone-700 font-medium">
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Udawalawe Jeep Safari</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Nine Arch Bridge Walk</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Southern Expressway</li>
+                <li class="flex items-center gap-1.5"><span class="text-[#d4a359] font-bold">●</span> Flexible Airport Drop</li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-stone-100 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-stone-500 block">From (Per Person)</span>
+                <span class="text-2xl font-extrabold text-[#0b2b26]" data-price-usd="520">$520</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <button type="button" data-open-package="tea-coast-escape" class="px-4 py-2.5 rounded-full border border-[#0b2b26] text-[#0b2b26] hover:bg-[#0b2b26] hover:text-white text-xs sm:text-sm font-bold transition-colors">
+                  View Itinerary
+                </button>
+                <button type="button" data-select-package="tea-coast-escape" class="px-5 py-2.5 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] text-xs sm:text-sm font-bold transition-colors">
+                  Book Tour
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MEET CHANDIMA — STORY, CREDENTIALS & PRIVATE FLEET
+  ===================================================================== -->
+  <section id="about" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <!-- Guide Portrait Column -->
+      <div class="lg:col-span-5 relative reveal">
+        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white">
+          <img src="assets/images/chandima-guide.jpg" alt="Chandima — Licensed Sri Lankan Private Tour Guide in Nuwara Eliya tea country" class="w-full h-[500px] object-cover object-top" />
+        </div>
+        <!-- Floating Credential Badge -->
+        <div class="absolute -bottom-6 -right-3 sm:right-6 bg-[#0b2b26] text-white p-5 rounded-2xl shadow-2xl border border-[#d4a359]/40 max-w-[260px]">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-[#d4a359] text-[#0b2b26] flex items-center justify-center font-extrabold text-lg">
+              ★
+            </div>
+            <div>
+              <p class="font-bold text-sm text-[#e5b869]">SLTDA Licensed Guide</p>
+              <p class="text-xs text-stone-300">English &amp; Sinhala Fluent</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Story & Pillars Column -->
+      <div class="lg:col-span-7 reveal reveal-delay-1">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#b85042]">Ayubowan! I’m Chandima</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-[#0b2b26] mt-2 leading-tight">
+          More Than a Driver — <br />
+          Your <span class="italic font-medium">Local Friend</span> Across the Island.
+        </h2>
+
+        <p class="mt-5 text-stone-600 text-base leading-relaxed">
+          Growing up between the central hills and southern coastlines taught me that Sri Lanka’s magic lies in the unplanned moments: sharing hot king-coconut water by a quiet paddy field, knowing which viewpoint avoids the tour buses, and introducing you to family-run kitchens you would never find online.
+        </p>
+        <p class="mt-4 text-stone-600 text-base leading-relaxed">
+          Whether you’re a solo explorer, honeymoon couple, or traveling with kids and grandparents, I personally drive a spotless, air-conditioned vehicle and tailor every single hour to your energy and curiosity.
+        </p>
+
+        <!-- 4 Value Pillars -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+            <h3 class="font-bold text-[#0b2b26] text-base flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-[#d4a359]/20 text-[#0b2b26] flex items-center justify-center text-xs font-bold">01</span>
+              Modern Private Fleet
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-2">
+              Choice of Toyota Prius Hybrid Sedan, Luxury SUV, or spacious Toyota KDH High-Roof Van with dual A/C and Wi-Fi.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+            <h3 class="font-bold text-[#0b2b26] text-base flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-[#d4a359]/20 text-[#0b2b26] flex items-center justify-center text-xs font-bold">02</span>
+              Zero Hidden Commissions
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-2">
+              Transparent pricing upfront — no forced tourist trap spice/gem shop stops unless you genuinely ask to visit.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+            <h3 class="font-bold text-[#0b2b26] text-base flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-[#d4a359]/20 text-[#0b2b26] flex items-center justify-center text-xs font-bold">03</span>
+              Golden-Hour Timing
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-2">
+              We time Sigiriya, Nine Arch Bridge, and Yala gates for magical light and peaceful moments before peak crowds arrive.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+            <h3 class="font-bold text-[#0b2b26] text-base flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-[#d4a359]/20 text-[#0b2b26] flex items-center justify-center text-xs font-bold">04</span>
+              Photography Companion
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-2">
+              Happy to capture candid couple portraits, train window shots, and scenic family photos along the way!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       PHOTO GALLERY WITH INTERACTIVE LIGHTBOX
+  ===================================================================== -->
+  <section id="gallery" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#b85042]">Visual Postcards</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-[#0b2b26] mt-2">
+          Moments Along the <span class="italic font-medium">Route</span>
+        </h2>
+        <p class="text-stone-600 mt-3 text-sm sm:text-base">
+          Click any photograph to open the full-screen gallery viewer.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+        <button type="button" class="gallery-item group relative col-span-2 row-span-2 rounded-2xl overflow-hidden h-[320px] sm:h-[440px] focus:outline-none" data-title="Sigiriya Sunrise Mist" data-caption="Early morning ascent overlooking the royal gardens of Lion Rock.">
+          <img src="assets/images/hero-sigiriya.jpg" alt="Sigiriya sunrise view" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-5">
+            <span class="text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Sigiriya Sunrise Mist ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative rounded-2xl overflow-hidden h-[152px] sm:h-[212px] focus:outline-none" data-title="Nine Arch Bridge Express" data-caption="Iconic blue mountain train crossing Ella’s misty jungle viaduct.">
+          <img src="assets/images/ella-train.jpg" alt="Ella Nine Arch Bridge train" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-4">
+            <span class="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Ella Highlands ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative rounded-2xl overflow-hidden h-[152px] sm:h-[212px] focus:outline-none" data-title="Yala Dawn Safari" data-caption="Wild Asian elephants walking past golden lagoons in Yala.">
+          <img src="assets/images/yala-wildlife.jpg" alt="Yala elephants" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-4">
+            <span class="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Yala Wildlife ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative rounded-2xl overflow-hidden h-[152px] sm:h-[212px] focus:outline-none" data-title="Mirissa Coconut Tree Hill" data-caption="Swaying palms above turquoise Indian Ocean swells in Mirissa.">
+          <img src="assets/images/mirissa-beach.jpg" alt="Mirissa beach" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-4">
+            <span class="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Mirissa Palms ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative rounded-2xl overflow-hidden h-[152px] sm:h-[212px] focus:outline-none" data-title="Galle Fort Lighthouse" data-caption="Golden hour reflections along the historic Dutch ramparts.">
+          <img src="assets/images/galle-coast.jpg" alt="Galle Fort lighthouse" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-4">
+            <span class="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Galle Sunset ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative col-span-2 rounded-2xl overflow-hidden h-[200px] sm:h-[250px] focus:outline-none" data-title="Sacred Temple of the Tooth, Kandy" data-caption="Twilight serenity along Kandy Lake before evening drumming rituals.">
+          <img src="assets/images/kandy-culture.jpg" alt="Kandy Temple twilight" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-5">
+            <span class="text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Sacred Kandy Twilight ↗</span>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item group relative col-span-2 rounded-2xl overflow-hidden h-[200px] sm:h-[250px] focus:outline-none" data-title="Tea Country Guiding with Chandima" data-caption="Personal guided walks through Nuwara Eliya’s lush emerald tea estates.">
+          <img src="assets/images/chandima-guide.jpg" alt="Chandima tour guide in tea hills" class="w-full h-full object-cover object-top" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/35 transition-colors flex items-end p-5">
+            <span class="text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Nuwara Eliya Tea Hills ↗</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       TESTIMONIALS CAROUSEL (DARK EMERALD BAND)
+  ===================================================================== -->
+  <section id="reviews" class="py-20 sm:py-24 bg-[#0b2b26] text-white relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#e5b869]">Verified Guest Stories</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold mt-2">
+          Travelers Who Became <span class="italic font-medium text-[#e5b869]">Family</span>
+        </h2>
+      </div>
+
+      <div id="testimonial-carousel" class="bg-white/5 backdrop-blur-md border border-white/15 rounded-3xl p-8 sm:p-12 relative reveal">
+        <!-- Slide 1 -->
+        <div class="testimonial-slide text-center">
+          <div class="text-[#e5b869] text-lg tracking-widest mb-4">★★★★★</div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug text-stone-100">
+            “Chandima turned our 10-day honeymoon into pure magic. He got us onto the Kandy–Ella train in window seats, spotted two leopards in Yala, and knew the best roadside curd &amp; treacle stall in the south!”
+          </blockquote>
+          <p class="mt-6 font-bold text-white text-sm uppercase tracking-wider">Sophie &amp; Liam Henderson · United Kingdom</p>
+          <p class="text-xs text-[#e5b869] mt-1">Wild Ceylon &amp; Southern Shores Tour</p>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="testimonial-slide hidden text-center">
+          <div class="text-[#e5b869] text-lg tracking-widest mb-4">★★★★★</div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug text-stone-100">
+            “Traveling with two young kids made us nervous, but Chandima’s KDH van was spotless, his driving was calm and safe, and our children still ask about ‘Uncle Chandima’ every week.”
+          </blockquote>
+          <p class="mt-6 font-bold text-white text-sm uppercase tracking-wider">Markus &amp; Elena Weber · Germany</p>
+          <p class="text-xs text-[#e5b869] mt-1">Cultural Heritage &amp; Misty Highlands (7 Days)</p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="testimonial-slide hidden text-center">
+          <div class="text-[#e5b869] text-lg tracking-widest mb-4">★★★★★</div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug text-stone-100">
+            “As a solo female traveler, safety and honesty meant everything to me. Zero tourist-trap pressure, punctual sunrise pickups at Sigiriya, and breathtaking photography spots I never would have found alone.”
+          </blockquote>
+          <p class="mt-6 font-bold text-white text-sm uppercase tracking-wider">Claire Deschamps · France</p>
+          <p class="text-xs text-[#e5b869] mt-1">The Grand Sri Lanka Odyssey (14 Days)</p>
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="mt-8 flex items-center justify-center gap-5">
+          <button id="prev-review" type="button" class="w-10 h-10 rounded-full border border-white/25 hover:border-[#e5b869] hover:text-[#e5b869] flex items-center justify-center transition-colors" aria-label="Previous review">
+            ←
+          </button>
+          <div class="flex items-center gap-2">
+            <button type="button" class="testimonial-dot h-2.5 w-8 rounded-full bg-[#d4a359] transition-all" aria-label="Review 1"></button>
+            <button type="button" class="testimonial-dot h-2.5 w-2.5 rounded-full bg-white/30 transition-all" aria-label="Review 2"></button>
+            <button type="button" class="testimonial-dot h-2.5 w-2.5 rounded-full bg-white/30 transition-all" aria-label="Review 3"></button>
+          </div>
+          <button id="next-review" type="button" class="w-10 h-10 rounded-full border border-white/25 hover:border-[#e5b869] hover:text-[#e5b869] flex items-center justify-center transition-colors" aria-label="Next review">
+            →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       INTERACTIVE BOOKING & CUSTOM TRIP PLANNER
+  ===================================================================== -->
+  <section id="book" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Left Info & Instant Estimate Card -->
+      <div class="lg:col-span-5 space-y-6 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-[#b85042]">Start Planning Today</span>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-[#0b2b26] leading-tight">
+          Craft Your Dream <span class="italic font-medium">Sri Lanka</span> Journey
+        </h2>
+        <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+          Tell Chandima your preferred dates, group size, and must-see places. You’ll receive a personalized route proposal with transparent pricing within 2 hours.
+        </p>
+
+        <!-- Live Estimate Box -->
+        <div class="p-6 rounded-3xl bg-[#0b2b26] text-white shadow-xl">
+          <div class="flex items-center justify-between">
+            <span class="text-xs uppercase tracking-widest text-[#e5b869] font-bold">Instant Group Estimate</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-stone-200">No Deposit Today</span>
+          </div>
+          <p id="booking-estimate" class="font-display text-4xl font-bold text-white mt-2">$1,780</p>
+          <p class="text-xs text-stone-300 mt-2">
+            Updates live based on your selected tour package, group size, vehicle class, and currency toggle.
+          </p>
+        </div>
+
+        <!-- Direct Contact Cards -->
+        <div class="space-y-3 pt-2">
+          <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-stone-200">
+            <span class="w-11 h-11 rounded-full bg-[#25D366]/15 text-[#128C7E] flex items-center justify-center font-bold text-lg">✆</span>
+            <div>
+              <p class="text-xs text-stone-500 font-medium">Direct WhatsApp / Call</p>
+              <p class="font-bold text-[#0b2b26] text-sm">+94 77 123 4567 (Chandima)</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-stone-200">
+            <span class="w-11 h-11 rounded-full bg-[#d4a359]/20 text-[#0b2b26] flex items-center justify-center font-bold text-lg">✉</span>
+            <div>
+              <p class="text-xs text-stone-500 font-medium">Email Inquiries</p>
+              <p class="font-bold text-[#0b2b26] text-sm">hello@tourismwithchandima.lk</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-stone-200/80 reveal reveal-delay-1">
+        <form id="booking-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="booking-name" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Full Name *</label>
+              <input id="booking-name" type="text" required placeholder="e.g. Kasun Perera" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#d4a359]" />
+            </div>
+            <div>
+              <label for="booking-email" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Email Address *</label>
+              <input id="booking-email" type="email" required placeholder="you@example.com" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#d4a359]" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <div>
+              <label for="booking-country" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Country</label>
+              <input id="booking-country" type="text" placeholder="e.g. UK, Australia, Sri Lanka" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#d4a359]" />
+            </div>
+            <div>
+              <label for="booking-date" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Arrival Date</label>
+              <input id="booking-date" type="date" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#d4a359]" />
+            </div>
+            <div>
+              <label for="booking-guests" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Travelers</label>
+              <select id="booking-guests" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+                <option value="1">1 Traveler</option>
+                <option value="2" selected>2 Travelers</option>
+                <option value="3">3 Travelers</option>
+                <option value="4">4 Travelers</option>
+                <option value="6">6+ Group</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="booking-package" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Tour Package</label>
+              <select id="booking-package" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+                <option value="cultural-highlands">Cultural Heritage &amp; Misty Highlands (7 Days)</option>
+                <option value="wild-ceylon-south">Wild Ceylon &amp; Southern Shores (9 Days)</option>
+                <option value="grand-odyssey">The Grand Sri Lanka Odyssey (14 Days)</option>
+                <option value="tea-coast-escape">Tea Highlands &amp; Coastal Escape (4 Days)</option>
+              </select>
+            </div>
+            <div>
+              <label for="booking-vehicle" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Private Vehicle</label>
+              <select id="booking-vehicle" class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#d4a359]">
+                <option value="sedan">A/C Hybrid Sedan (1–3 Pax)</option>
+                <option value="suv">Luxury Hybrid SUV (1–4 Pax)</option>
+                <option value="van">Toyota KDH High-Roof Van (4–9 Pax)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="booking-notes" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Special Requests or Custom Stops</label>
+            <textarea id="booking-notes" rows="3" placeholder="Tell us about dietary needs, hotel style (boutique/luxury), kids, or places you’d love to add..." class="w-full rounded-xl bg-[#faf7f2] border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#d4a359]"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button type="submit" class="flex-1 py-3.5 px-6 rounded-full bg-[#0b2b26] hover:bg-[#14453d] text-white font-bold text-sm transition-colors shadow-lg">
+              Request Custom Proposal
+            </button>
+            <button id="whatsapp-submit-btn" type="button" class="flex-1 py-3.5 px-6 rounded-full bg-[#25D366] hover:bg-[#1fb858] text-[#0b2b26] font-bold text-sm transition-colors shadow-md flex items-center justify-center gap-2">
+              <span>Chat on WhatsApp</span>
+              <span>↗</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation State -->
+        <div id="booking-success" class="hidden text-center py-10 space-y-4">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-3xl mx-auto">✓</div>
+          <h3 class="font-display text-3xl font-bold text-[#0b2b26]">Ayubowan! Request Prepared</h3>
+          <p id="booking-success-summary" class="text-sm text-stone-600 max-w-md mx-auto leading-relaxed"></p>
+          <button id="reset-booking-btn" type="button" class="mt-4 px-6 py-2.5 rounded-full border border-[#0b2b26] text-[#0b2b26] font-bold text-xs uppercase tracking-wider hover:bg-[#0b2b26] hover:text-white transition-colors">
+            Plan Another Inquiry
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+  ===================================================================== -->
+  <footer class="bg-[#081f1b] text-stone-300 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-2">
+          <h3 class="font-display text-3xl font-bold text-white">
+            Tourism with <span class="text-[#e5b869]">Chandima</span>
+          </h3>
+          <p class="mt-3 text-sm text-stone-400 max-w-md leading-relaxed">
+            Handcrafted private tours across Sri Lanka led by an experienced, licensed local chauffeur-guide. Safe vehicles, authentic village hospitality, and unforgettable landscapes.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#e5b869] mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#destinations" class="hover:text-white transition-colors">Destinations</a></li>
+            <li><a href="#packages" class="hover:text-white transition-colors">Tour Packages</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About Chandima</a></li>
+            <li><a href="#gallery" class="hover:text-white transition-colors">Photo Gallery</a></li>
+            <li><a href="#book" class="hover:text-white transition-colors">Custom Quote</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#e5b869] mb-4">Top Routes</h4>
+          <ul class="space-y-2.5 text-sm text-stone-400">
+            <li>Colombo Airport ↔ Sigiriya</li>
+            <li>Kandy ↔ Ella Scenic Train</li>
+            <li>Yala &amp; Udawalawe Safaris</li>
+            <li>Mirissa Whales ↔ Galle Fort</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+        <p>© 2026 Tourism with Chandima. All rights reserved. Crafted with Sri Lankan warmth.</p>
+        <p>Colombo · Kandy · Galle · Sri Lanka</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a
+    href="#book"
+    aria-label="Plan trip or message Chandima"
+    class="whatsapp-pulse fixed bottom-6 right-6 z-30 w-14 h-14 rounded-full bg-[#25D366] text-[#0b2b26] flex items-center justify-center shadow-2xl hover:scale-110 transition-transform font-bold text-2xl"
+    title="Plan Your Trip with Chandima"
+  >
+    💬
+  </a>
+
+  <!-- =====================================================================
+       MODAL: TOUR PACKAGE DAY-BY-DAY ITINERARY
+  ===================================================================== -->
+  <div id="itinerary-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel bg-[#faf7f2] rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-white/40">
+      <div class="relative h-56 sm:h-64">
+        <img id="modal-image" src="" alt="" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2b26] via-[#0b2b26]/30 to-transparent"></div>
+        <button id="modal-close-btn" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center text-lg transition-colors" aria-label="Close modal">
+          ✕
+        </button>
+        <div class="absolute bottom-5 left-6 right-6 text-white">
+          <span id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-[#d4a359] text-[#0b2b26] text-xs font-bold mb-2"></span>
+          <h3 id="modal-title" class="font-display text-3xl sm:text-4xl font-bold"></h3>
+          <p id="modal-route" class="text-xs sm:text-sm text-stone-200 mt-1"></p>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="md:col-span-2">
+            <h4 class="text-xs font-bold uppercase tracking-widest text-[#b85042]">Overview</h4>
+            <p id="modal-summary" class="text-sm sm:text-base text-stone-700 mt-2 leading-relaxed"></p>
+            <p class="mt-3 text-xs font-semibold text-[#0b2b26]">
+              Transport: <span id="modal-vehicle" class="font-normal text-stone-600"></span>
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-stone-200 flex flex-col justify-between">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-stone-500">Estimated From</span>
+              <p id="modal-price" class="font-display text-3xl font-bold text-[#0b2b26] mt-1" data-price-usd="890">$890</p>
+              <span class="text-[11px] text-stone-500">per person · 100% private</span>
+            </div>
+            <button id="modal-book-btn" type="button" class="mt-4 w-full py-2.5 px-4 rounded-full bg-[#d4a359] hover:bg-[#e5b869] text-[#0b2b26] font-bold text-sm transition-colors">
+              Customize &amp; Book
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#b85042] mb-3">What’s Included</h4>
+          <ul id="modal-inclusions" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#b85042] mb-4">Day-by-Day Route</h4>
+          <div id="modal-itinerary-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL: FULL-SCREEN GALLERY LIGHTBOX
+  ===================================================================== -->
+  <div id="lightbox-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/92 backdrop-blur-md flex items-center justify-center p-4" aria-hidden="true" role="dialog" aria-modal="true">
+    <button id="lightbox-close" type="button" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center text-xl transition-colors" aria-label="Close lightbox">
+      ✕
+    </button>
+    <button id="lightbox-prev" type="button" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center text-xl transition-colors" aria-label="Previous photo">
+      ←
+    </button>
+    <button id="lightbox-next" type="button" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center text-xl transition-colors" aria-label="Next photo">
+      →
+    </button>
+
+    <div class="modal-panel max-w-5xl w-full text-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto mx-auto rounded-2xl shadow-2xl object-contain" />
+      <div class="mt-4 text-white">
+        <span id="lightbox-counter" class="text-xs uppercase tracking-widest text-[#e5b869] font-bold"></span>
+        <h3 id="lightbox-title" class="font-display text-2xl font-bold mt-1"></h3>
+        <p id="lightbox-caption" class="text-sm text-stone-300 mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+/* ==========================================================================
+   Travel with Chamara & Chandima — Custom Styles & Micro-Interactions
+   Pure static CSS complementing Tailwind CDN (No Node.js required)
+   ========================================================================== */
+
+:root {
+  --emerald-deep: #0b2b26;
+  --emerald-mid: #14453d;
+  --ceylon-gold: #d4a359;
+  --ceylon-gold-bright: #e5b869;
+  --linen-bg: #faf7f2;
+  --sand-soft: #f2ece1;
+  --terracotta: #b85042;
+  --ink-dark: #16221f;
+  --ink-muted: #52615d;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--linen-bg);
+  color: var(--ink-dark);
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--linen-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5bba9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ceylon-gold);
+}
+
+/* Glassmorphism Navigation */
+.nav-glass {
+  background: rgba(11, 43, 38, 0.42);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease;
+}
+
+.nav-glass.scrolled {
+  background: rgba(11, 43, 38, 0.94);
+  box-shadow: 0 12px 32px rgba(8, 28, 25, 0.22);
+  border-bottom-color: rgba(212, 163, 89, 0.24);
+}
+
+/* Hero subtle Ken Burns ambient motion */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.hero-ken-burns {
+  animation: kenBurnsSlow 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Reveal-on-scroll transitions */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.reveal-delay-2 {
+  transition-delay: 0.2s;
+}
+
+.reveal-delay-3 {
+  transition-delay: 0.3s;
+}
+
+/* Card hover elevation & image zoom */
+.destination-card img,
+.gallery-item img,
+.package-card img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.destination-card:hover img,
+.gallery-item:hover img,
+.package-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Filter pill active state */
+.filter-btn.active {
+  background-color: var(--emerald-deep);
+  color: #ffffff;
+  border-color: var(--emerald-deep);
+  box-shadow: 0 8px 20px rgba(11, 43, 38, 0.18);
+}
+
+/* Currency pill toggle */
+.currency-btn.active {
+  background-color: var(--ceylon-gold);
+  color: var(--emerald-deep);
+  font-weight: 700;
+}
+
+/* Floating WhatsApp pulse */
+@keyframes softPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.48);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+  }
+}
+
+.whatsapp-pulse {
+  animation: softPulse 2.6s infinite;
+}
+
+/* Modal & Lightbox backdrop transitions */
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+.modal-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-panel {
+  transform: translateY(18px) scale(0.98);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-backdrop.open .modal-panel {
+  transform: translateY(0) scale(1);
+}
+
+/* Decorative subtle dot pattern */
+.ceylon-pattern {
+  background-image: radial-gradient(rgba(212, 163, 89, 0.18) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Reduced motion preference support */
+@media (prefers-reduced-motion: reduce) {
+  .hero-ken-burns,
+  .whatsapp-pulse {
+    animation: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
